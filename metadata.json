@@ -1,0 +1,6 @@
+{
+  "name": "Simulateur Hypothécaire",
+  "description": "Simulation de prêt hypothécaire avec tableau d'amortissement.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
